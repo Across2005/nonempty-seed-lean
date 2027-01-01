@@ -1,0 +1,15 @@
+=== QnPeano: exit=0, warnings=0, public_thms=53, sorry_tokens=0, axiom_decls=0 ===
+=== QnEncodings: exit=0, warnings=0, public_thms=18, sorry_tokens=0, axiom_decls=0 ===
+=== SetTheoryCore: exit=0, warnings=0, public_thms=34, sorry_tokens=0, axiom_decls=0 ===
+=== PhysicsAlgebra: exit=0, warnings=0, public_thms=40, sorry_tokens=0, axiom_decls=0 ===
+=== MeasurementAndKraus: exit=0, warnings=0, public_thms=49, sorry_tokens=0, axiom_decls=0 ===
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+=== QuantumStructures: exit=0, warnings=0, public_thms=25, sorry_tokens=0, axiom_decls=0 ===
+=== SupplementaryMath: exit=0, warnings=0, public_thms=15, sorry_tokens=0, axiom_decls=0 ===
+=== AllVerified: exit=0, output='' ===
+=== AxiomCheck: exit=0 ===

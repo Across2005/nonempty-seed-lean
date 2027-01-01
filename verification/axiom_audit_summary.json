@@ -1,0 +1,1444 @@
+{
+  "lean_toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "mathlib_git_rev": "3b2fec77445bc056c5a530b305e8b8bdeceb4d33",
+  "modules": [
+    {
+      "module": "QnPeano",
+      "namespace": "NonEmptySeed",
+      "exit_code": 0,
+      "sorry_or_admit_tokens": 0,
+      "axiom_declarations": 0,
+      "warnings": 0,
+      "public_theorems": 53,
+      "theorem_names": [
+        "NonEmptySeed.Qseq_zero",
+        "NonEmptySeed.Qseq_succ",
+        "NonEmptySeed.Qseq_eq_range_of_pos",
+        "NonEmptySeed.Qseq_one",
+        "NonEmptySeed.alphaRank_eq",
+        "NonEmptySeed.Qseq_mem_self_of_lt",
+        "NonEmptySeed.Qseq_mem_zero_iff",
+        "NonEmptySeed.rank_Qseq",
+        "NonEmptySeed.Qseq_injective",
+        "NonEmptySeed.Qseq_inj_iff",
+        "NonEmptySeed.ncard_Qseq_zero",
+        "NonEmptySeed.ncard_Qseq_of_pos",
+        "NonEmptySeed.ncard_Qseq",
+        "NonEmptySeed.Qseq_zero_ne_empty",
+        "NonEmptySeed.mem_Qset_iff",
+        "NonEmptySeed.qset_exists",
+        "NonEmptySeed.Qindex_spec",
+        "NonEmptySeed.Qindex_eq_of_val_eq",
+        "NonEmptySeed.Qindex_F",
+        "NonEmptySeed.F_ext",
+        "NonEmptySeed.sQ_eq_F",
+        "NonEmptySeed.Qindex_sQ",
+        "NonEmptySeed.peano_P1_val",
+        "NonEmptySeed.peano_P1_mem",
+        "NonEmptySeed.peano_P2_mem",
+        "NonEmptySeed.peano_P3_injective",
+        "NonEmptySeed.peano_P4",
+        "NonEmptySeed.peano_P5",
+        "NonEmptySeed.peano_induction_schema",
+        "NonEmptySeed.F_injective",
+        "NonEmptySeed.F_surjective",
+        "NonEmptySeed.F_bijective",
+        "NonEmptySeed.infinite_QType",
+        "NonEmptySeed.F_zero",
+        "NonEmptySeed.F_succ",
+        "NonEmptySeed.peanoEquiv_zero",
+        "NonEmptySeed.peanoEquiv_succ",
+        "NonEmptySeed.posMap_F",
+        "NonEmptySeed.posMap_Qzero",
+        "NonEmptySeed.posMap_sQ",
+        "NonEmptySeed.position_card_separation",
+        "NonEmptySeed.position_predecessor_pos",
+        "NonEmptySeed.position_predecessor_zero",
+        "NonEmptySeed.unique_recursion",
+        "NonEmptySeed.anchor_ne_singleton",
+        "NonEmptySeed.mem_Qseq_of_pos_iff",
+        "NonEmptySeed.Qseq_succ_union_of_pos",
+        "NonEmptySeed.Q1_ne_Q0_union",
+        "NonEmptySeed.u_not_mem_Q1",
+        "NonEmptySeed.Q0_mem_Q1",
+        "NonEmptySeed.a_mem_Q0",
+        "NonEmptySeed.not_isTransitive_Q1",
+        "NonEmptySeed.not_isOrdinal_Q1"
+      ],
+      "output": ""
+    },
+    {
+      "module": "QnEncodings",
+      "namespace": "NonEmptySeed",
+      "exit_code": 0,
+      "sorry_or_admit_tokens": 0,
+      "axiom_declarations": 0,
+      "warnings": 0,
+      "public_theorems": 18,
+      "theorem_names": [
+        "NonEmptySeed.vEnc_zero",
+        "NonEmptySeed.vEnc_succ",
+        "NonEmptySeed.zEnc_zero",
+        "NonEmptySeed.zEnc_succ",
+        "NonEmptySeed.coe_vEnc_insert",
+        "NonEmptySeed.vEnc_not_mem_coe",
+        "NonEmptySeed.vEnc_finite_and_ncard",
+        "NonEmptySeed.ncard_vEnc",
+        "NonEmptySeed.ncard_zEnc_of_pos",
+        "NonEmptySeed.rank_zEnc",
+        "NonEmptySeed.zEnc_injective",
+        "NonEmptySeed.vEnc_injective",
+        "NonEmptySeed.zEnc_two_ne_vEnc_two",
+        "NonEmptySeed.benacerraf_three_encodings_isomorphic",
+        "NonEmptySeed.a_mem_Qseq_zero",
+        "NonEmptySeed.zf_card_Qseq_zero",
+        "NonEmptySeed.zf_card_Qseq_pos",
+        "NonEmptySeed.zf_card_Qset_aleph0"
+      ],
+      "output": ""
+    },
+    {
+      "module": "SetTheoryCore",
+      "namespace": "SetTheoryCore",
+      "exit_code": 0,
+      "sorry_or_admit_tokens": 0,
+      "axiom_declarations": 0,
+      "warnings": 0,
+      "public_theorems": 34,
+      "theorem_names": [
+        "SetTheoryCore.cantor_no_surjective_set",
+        "SetTheoryCore.singleton_into_powerset_injective",
+        "SetTheoryCore.cardinal_lt_two_power",
+        "SetTheoryCore.mk_type_lt_power_set",
+        "SetTheoryCore.powIter_zero",
+        "SetTheoryCore.powIter_succ",
+        "SetTheoryCore.powIter_lt_succ",
+        "SetTheoryCore.powIter_strictMono",
+        "SetTheoryCore.aleph0_powIter_strictMono",
+        "SetTheoryCore.zf_card_lt_powerset_card",
+        "SetTheoryCore.powerset_not_mem_self",
+        "SetTheoryCore.no_universal_ZFSet",
+        "SetTheoryCore.exists_not_mem_ZFSet",
+        "SetTheoryCore.no_bounding_ordinal",
+        "SetTheoryCore.process_unbounded_nat",
+        "SetTheoryCore.no_maximal_nat",
+        "SetTheoryCore.no_strict_supremum_nat",
+        "SetTheoryCore.nat_inductive_univ",
+        "SetTheoryCore.nat_inductive_minimal",
+        "SetTheoryCore.no_finite_inductive_nat",
+        "SetTheoryCore.cantorPair_formula",
+        "SetTheoryCore.two_mul_tri",
+        "SetTheoryCore.tri_succ",
+        "SetTheoryCore.tri_strictMono",
+        "SetTheoryCore.tri_ge_self",
+        "SetTheoryCore.cantorPair_pair_injective",
+        "SetTheoryCore.cantorPair_injective",
+        "SetTheoryCore.cantorPair_surjective",
+        "SetTheoryCore.cantorPair_bijective",
+        "SetTheoryCore.mk_nat_prod_eq_aleph0",
+        "SetTheoryCore.continuum_eq",
+        "SetTheoryCore.ch_eq_continuum_aleph1",
+        "SetTheoryCore.aleph0_lt_continuum",
+        "SetTheoryCore.aleph0_lt_aleph1"
+      ],
+      "output": ""
+    },
+    {
+      "module": "PhysicsAlgebra",
+      "namespace": "PhysicsAlgebra",
+      "exit_code": 0,
+      "sorry_or_admit_tokens": 0,
+      "axiom_declarations": 0,
+      "warnings": 0,
+      "public_theorems": 40,
+      "theorem_names": [
+        "PhysicsAlgebra.uStarC_im",
+        "PhysicsAlgebra.uStarC_mul_self",
+        "PhysicsAlgebra.uStarC_im_ne_zero",
+        "PhysicsAlgebra.uStarC_not_real",
+        "PhysicsAlgebra.uStarC_normSq",
+        "PhysicsAlgebra.uStarC_norm",
+        "PhysicsAlgebra.uStarC_conj_sq",
+        "PhysicsAlgebra.scale_limit_at_zero",
+        "PhysicsAlgebra.scale_nonzero",
+        "PhysicsAlgebra.PR_idempotent",
+        "PhysicsAlgebra.PI_idempotent",
+        "PhysicsAlgebra.PR_mul_PI_zero",
+        "PhysicsAlgebra.PI_mul_PR_zero",
+        "PhysicsAlgebra.PR_add_PI",
+        "PhysicsAlgebra.Jrot_square",
+        "PhysicsAlgebra.Jrot_det_one",
+        "PhysicsAlgebra.PI_kills_first_basis",
+        "PhysicsAlgebra.Jrot_maps_first_to_second",
+        "PhysicsAlgebra.adOp_ket",
+        "PhysicsAlgebra.annOp_ket_zero",
+        "PhysicsAlgebra.annOp_ket_succ",
+        "PhysicsAlgebra.ccr_on_ket",
+        "PhysicsAlgebra.boson_ccr",
+        "PhysicsAlgebra.numOp_eigen_ket",
+        "PhysicsAlgebra.vacuum_eigen",
+        "PhysicsAlgebra.vacuum_vec_ne_zero",
+        "PhysicsAlgebra.Ushift_ket",
+        "PhysicsAlgebra.Ddown_ket_zero",
+        "PhysicsAlgebra.Ddown_ket_succ",
+        "PhysicsAlgebra.D_apply_U_ket",
+        "PhysicsAlgebra.D_comp_U",
+        "PhysicsAlgebra.U_comp_D_ne_id",
+        "PhysicsAlgebra.Ushift_injective",
+        "PhysicsAlgebra.Ushift_not_surjective",
+        "PhysicsAlgebra.ferm_ann_sq",
+        "PhysicsAlgebra.ferm_create_sq",
+        "PhysicsAlgebra.ferm_anticommutator",
+        "PhysicsAlgebra.ferm_num_matrix",
+        "PhysicsAlgebra.ferm_num_eigen_one",
+        "PhysicsAlgebra.ferm_num_eigen_zero"
+      ],
+      "output": ""
+    },
+    {
+      "module": "MeasurementAndKraus",
+      "namespace": "MeasurementKraus",
+      "exit_code": 0,
+      "sorry_or_admit_tokens": 0,
+      "axiom_declarations": 0,
+      "warnings": 0,
+      "public_theorems": 49,
+      "theorem_names": [
+        "MeasurementKraus.trace_krausChannel",
+        "MeasurementKraus.sum_krausProb_eq_trace",
+        "MeasurementKraus.trace_krausSelectiveState",
+        "MeasurementKraus.kraus_weighted_average_eq_channel",
+        "MeasurementKraus.trace_proj_cycle_idem",
+        "MeasurementKraus.trace_ludersMap",
+        "MeasurementKraus.luders_sector_prob_invariant",
+        "MeasurementKraus.trace_ludersSelective",
+        "MeasurementKraus.P0_mul_P1",
+        "MeasurementKraus.P1_mul_P0",
+        "MeasurementKraus.P0_add_P1",
+        "MeasurementKraus.P0_idem",
+        "MeasurementKraus.P1_idem",
+        "MeasurementKraus.N2_eigen_zero",
+        "MeasurementKraus.N2_eigen_one",
+        "MeasurementKraus.prop_3_1_not_number_eigenvector",
+        "MeasurementKraus.trace_qubitDensity",
+        "MeasurementKraus.descFactorial_ratio_eq_choose",
+        "MeasurementKraus.lossWeight_eq_binomial",
+        "MeasurementKraus.loss_binomial_nonneg",
+        "MeasurementKraus.loss_binomial_sum_one",
+        "MeasurementKraus.four_add_sq_pos",
+        "MeasurementKraus.PexcOriginal_eq_dimless",
+        "MeasurementKraus.PexcDimless_nonneg",
+        "MeasurementKraus.PexcDimless_le_envelope",
+        "MeasurementKraus.PexcDimless_attains_envelope",
+        "MeasurementKraus.envelope_val_delta_zero",
+        "MeasurementKraus.envelope_val_delta_two",
+        "MeasurementKraus.envelope_val_delta_ten",
+        "MeasurementKraus.PexcOriginal_resonant",
+        "MeasurementKraus.PexcOriginal_resonant_first_max",
+        "MeasurementKraus.PexcOriginal_resonant_return_zero",
+        "MeasurementKraus.jc_threshold_iff",
+        "MeasurementKraus.jc_threshold_nine_tenths",
+        "MeasurementKraus.decoherence_cross_term_bound",
+        "MeasurementKraus.innerFock_ket_left",
+        "MeasurementKraus.innerFock_smul_smul_ket",
+        "MeasurementKraus.innerFock_self_smul_ket",
+        "MeasurementKraus.tScale_ket",
+        "MeasurementKraus.annOp_pow_ket",
+        "MeasurementKraus.annOp_pow_ket_of_lt",
+        "MeasurementKraus.lossKrausCorrect_action",
+        "MeasurementKraus.lossKrausCorrect_action_of_lt",
+        "MeasurementKraus.lossKrausCorrect_diag_inner",
+        "MeasurementKraus.lossKrausCorrect_off_diag",
+        "MeasurementKraus.lossKrausCorrect_basis_completeness",
+        "MeasurementKraus.lossKrausReversed_half_one_m0",
+        "MeasurementKraus.lossKrausReversed_half_one_m1",
+        "MeasurementKraus.reversed_half_prob_sum_ne_one"
+      ],
+      "output": "Try this:\n  [apply] ring_nf\n  \n  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.\n    \n  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead."
+    },
+    {
+      "module": "QuantumStructures",
+      "namespace": "QuantumStructures",
+      "exit_code": 0,
+      "sorry_or_admit_tokens": 0,
+      "axiom_declarations": 0,
+      "warnings": 0,
+      "public_theorems": 25,
+      "theorem_names": [
+        "QuantumStructures.l2ComplexCompleteSpace",
+        "QuantumStructures.occLabels_countable",
+        "QuantumStructures.occLabels_infinite",
+        "QuantumStructures.occLabels_card_aleph0",
+        "QuantumStructures.product_card_comm",
+        "QuantumStructures.Ntot_ket2",
+        "QuantumStructures.Ntot_eigen_10",
+        "QuantumStructures.Ntot_eigen_01",
+        "QuantumStructures.transfer_states_distinct",
+        "QuantumStructures.Nf_add_Na_eq_one",
+        "QuantumStructures.Xex_comm_Ntot",
+        "QuantumStructures.Xex_swaps_forward",
+        "QuantumStructures.Xex_swaps_backward",
+        "QuantumStructures.Hint3_comm_Nexc3",
+        "QuantumStructures.Hjc3_comm_Nexc3",
+        "QuantumStructures.Hint3_maps_1g",
+        "QuantumStructures.Hint3_maps_0e",
+        "QuantumStructures.Hint3_matrix_element_ne_zero",
+        "QuantumStructures.Hjc3_dark_state",
+        "QuantumStructures.subset_double_commSet",
+        "QuantumStructures.commSet_antitone",
+        "QuantumStructures.double_commSet_mono",
+        "QuantumStructures.qseq_self_eq",
+        "QuantumStructures.qseq_subst",
+        "QuantumStructures.qseq_ne_of_index_ne"
+      ],
+      "output": ""
+    },
+    {
+      "module": "SupplementaryMath",
+      "namespace": "SupplementaryMath",
+      "exit_code": 0,
+      "sorry_or_admit_tokens": 0,
+      "axiom_declarations": 0,
+      "warnings": 0,
+      "public_theorems": 15,
+      "theorem_names": [
+        "SupplementaryMath.real_pos_is_positive_cone",
+        "SupplementaryMath.complex_no_positive_cone",
+        "SupplementaryMath.prod_real_zero_divisors",
+        "SupplementaryMath.contentUnion_empty_right",
+        "SupplementaryMath.contentUnion_singleton_ncard",
+        "SupplementaryMath.zero_mem_singleton_not_mem_empty",
+        "SupplementaryMath.freeU_indicators",
+        "SupplementaryMath.anchor_preserves_nu_changes_ell",
+        "SupplementaryMath.coupleA2_indicators",
+        "SupplementaryMath.hold_branch_nu",
+        "SupplementaryMath.kappa_not_arithmetic_particle_increase",
+        "SupplementaryMath.occupation_solution_card_eq_choose",
+        "SupplementaryMath.inner_self_re_eq_norm_sq",
+        "SupplementaryMath.rayTransitionProb_eq_norm_form",
+        "SupplementaryMath.rayTransitionProb_smul_invariant"
+      ],
+      "output": ""
+    }
+  ],
+  "total_public_theorems": 234,
+  "sorry_count": 0,
+  "axiom_declarations": 0,
+  "axioms_observed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sorryAx": 0,
+  "all_verified_exit_code": 0,
+  "all_verified_output": "",
+  "axiom_audit_exit_code": 0,
+  "axiom_results_parsed": 234,
+  "theorems_without_axioms": 12,
+  "per_theorem_axioms": {
+    "NonEmptySeed.Qseq_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.Qseq_succ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.Qseq_eq_range_of_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.Qseq_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.alphaRank_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.Qseq_mem_self_of_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.Qseq_mem_zero_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.rank_Qseq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.Qseq_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.Qseq_inj_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.ncard_Qseq_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.ncard_Qseq_of_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.ncard_Qseq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.Qseq_zero_ne_empty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.mem_Qset_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.qset_exists": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.Qindex_spec": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.Qindex_eq_of_val_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.Qindex_F": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.F_ext": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.sQ_eq_F": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.Qindex_sQ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.peano_P1_val": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.peano_P1_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.peano_P2_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.peano_P3_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.peano_P4": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.peano_P5": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.peano_induction_schema": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.F_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.F_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.F_bijective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.infinite_QType": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.F_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.F_succ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.peanoEquiv_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.peanoEquiv_succ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.posMap_F": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.posMap_Qzero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.posMap_sQ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.position_card_separation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.position_predecessor_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.position_predecessor_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.unique_recursion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.anchor_ne_singleton": [
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.mem_Qseq_of_pos_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.Qseq_succ_union_of_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.Q1_ne_Q0_union": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.u_not_mem_Q1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.Q0_mem_Q1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.a_mem_Q0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.not_isTransitive_Q1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.not_isOrdinal_Q1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.vEnc_zero": [
+      "Quot.sound"
+    ],
+    "NonEmptySeed.vEnc_succ": [
+      "Quot.sound"
+    ],
+    "NonEmptySeed.zEnc_zero": [
+      "Quot.sound"
+    ],
+    "NonEmptySeed.zEnc_succ": [
+      "Quot.sound"
+    ],
+    "NonEmptySeed.coe_vEnc_insert": [
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.vEnc_not_mem_coe": [
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.vEnc_finite_and_ncard": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.ncard_vEnc": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.ncard_zEnc_of_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.rank_zEnc": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.zEnc_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.vEnc_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.zEnc_two_ne_vEnc_two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.benacerraf_three_encodings_isomorphic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.a_mem_Qseq_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.zf_card_Qseq_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.zf_card_Qseq_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonEmptySeed.zf_card_Qset_aleph0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.cantor_no_surjective_set": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.singleton_into_powerset_injective": [
+      "propext"
+    ],
+    "SetTheoryCore.cardinal_lt_two_power": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.mk_type_lt_power_set": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.powIter_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.powIter_succ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.powIter_lt_succ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.powIter_strictMono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.aleph0_powIter_strictMono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.zf_card_lt_powerset_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.powerset_not_mem_self": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.no_universal_ZFSet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.exists_not_mem_ZFSet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.no_bounding_ordinal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.process_unbounded_nat": [],
+    "SetTheoryCore.no_maximal_nat": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.no_strict_supremum_nat": [],
+    "SetTheoryCore.nat_inductive_univ": [],
+    "SetTheoryCore.nat_inductive_minimal": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.no_finite_inductive_nat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.cantorPair_formula": [],
+    "SetTheoryCore.two_mul_tri": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.tri_succ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.tri_strictMono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.tri_ge_self": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.cantorPair_pair_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.cantorPair_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.cantorPair_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.cantorPair_bijective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.mk_nat_prod_eq_aleph0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.continuum_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.ch_eq_continuum_aleph1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.aleph0_lt_continuum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SetTheoryCore.aleph0_lt_aleph1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.uStarC_im": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.uStarC_mul_self": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.uStarC_im_ne_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.uStarC_not_real": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.uStarC_normSq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.uStarC_norm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.uStarC_conj_sq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.scale_limit_at_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.scale_nonzero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.PR_idempotent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.PI_idempotent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.PR_mul_PI_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.PI_mul_PR_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.PR_add_PI": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.Jrot_square": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.Jrot_det_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.PI_kills_first_basis": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.Jrot_maps_first_to_second": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.adOp_ket": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.annOp_ket_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.annOp_ket_succ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.ccr_on_ket": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.boson_ccr": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.numOp_eigen_ket": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.vacuum_eigen": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.vacuum_vec_ne_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.Ushift_ket": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.Ddown_ket_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.Ddown_ket_succ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.D_apply_U_ket": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.D_comp_U": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.U_comp_D_ne_id": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.Ushift_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.Ushift_not_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.ferm_ann_sq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.ferm_create_sq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.ferm_anticommutator": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.ferm_num_matrix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.ferm_num_eigen_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhysicsAlgebra.ferm_num_eigen_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.trace_krausChannel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.sum_krausProb_eq_trace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.trace_krausSelectiveState": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.kraus_weighted_average_eq_channel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.trace_proj_cycle_idem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.trace_ludersMap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.luders_sector_prob_invariant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.trace_ludersSelective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.P0_mul_P1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.P1_mul_P0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.P0_add_P1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.P0_idem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.P1_idem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.N2_eigen_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.N2_eigen_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.prop_3_1_not_number_eigenvector": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.trace_qubitDensity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.descFactorial_ratio_eq_choose": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.lossWeight_eq_binomial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.loss_binomial_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.loss_binomial_sum_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.four_add_sq_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.PexcOriginal_eq_dimless": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.PexcDimless_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.PexcDimless_le_envelope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.PexcDimless_attains_envelope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.envelope_val_delta_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.envelope_val_delta_two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.envelope_val_delta_ten": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.PexcOriginal_resonant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.PexcOriginal_resonant_first_max": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.PexcOriginal_resonant_return_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.jc_threshold_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.jc_threshold_nine_tenths": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.decoherence_cross_term_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.innerFock_ket_left": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.innerFock_smul_smul_ket": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.innerFock_self_smul_ket": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.tScale_ket": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.annOp_pow_ket": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.annOp_pow_ket_of_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.lossKrausCorrect_action": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.lossKrausCorrect_action_of_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.lossKrausCorrect_diag_inner": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.lossKrausCorrect_off_diag": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.lossKrausCorrect_basis_completeness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.lossKrausReversed_half_one_m0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.lossKrausReversed_half_one_m1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MeasurementKraus.reversed_half_prob_sum_ne_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumStructures.l2ComplexCompleteSpace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumStructures.occLabels_countable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumStructures.occLabels_infinite": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumStructures.occLabels_card_aleph0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumStructures.product_card_comm": [
+      "Quot.sound"
+    ],
+    "QuantumStructures.Ntot_ket2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumStructures.Ntot_eigen_10": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumStructures.Ntot_eigen_01": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumStructures.transfer_states_distinct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumStructures.Nf_add_Na_eq_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumStructures.Xex_comm_Ntot": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumStructures.Xex_swaps_forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumStructures.Xex_swaps_backward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumStructures.Hint3_comm_Nexc3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumStructures.Hjc3_comm_Nexc3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumStructures.Hint3_maps_1g": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumStructures.Hint3_maps_0e": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumStructures.Hint3_matrix_element_ne_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumStructures.Hjc3_dark_state": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumStructures.subset_double_commSet": [],
+    "QuantumStructures.commSet_antitone": [],
+    "QuantumStructures.double_commSet_mono": [],
+    "QuantumStructures.qseq_self_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumStructures.qseq_subst": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumStructures.qseq_ne_of_index_ne": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SupplementaryMath.real_pos_is_positive_cone": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SupplementaryMath.complex_no_positive_cone": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SupplementaryMath.prod_real_zero_divisors": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SupplementaryMath.contentUnion_empty_right": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SupplementaryMath.contentUnion_singleton_ncard": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SupplementaryMath.zero_mem_singleton_not_mem_empty": [
+      "propext"
+    ],
+    "SupplementaryMath.freeU_indicators": [],
+    "SupplementaryMath.anchor_preserves_nu_changes_ell": [],
+    "SupplementaryMath.coupleA2_indicators": [],
+    "SupplementaryMath.hold_branch_nu": [],
+    "SupplementaryMath.kappa_not_arithmetic_particle_increase": [],
+    "SupplementaryMath.occupation_solution_card_eq_choose": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SupplementaryMath.inner_self_re_eq_norm_sq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SupplementaryMath.rayTransitionProb_eq_norm_form": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SupplementaryMath.rayTransitionProb_smul_invariant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "elapsed_seconds": 267.32,
+  "ok": true
+}
